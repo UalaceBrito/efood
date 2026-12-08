@@ -11,7 +11,6 @@ const Wrapper = styled.footer`
   color: ${colors.accent};
 
   ${Logo} {
-    display: inline-block;
     margin-bottom: 32px;
   }
 
